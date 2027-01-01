@@ -1,38 +1,50 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
-  <img src="assets/hero-light.svg" alt="Kartik Pal, ABV-IIITM Gwalior 2023 to 2028. Web apps end to end and dev tools that check their own work. SDE intern at Inforida, open to a Summer 2027 SDE internship.">
+  <img src="assets/hero-light.svg" alt="Kartik Pal, ABV-IIITM Gwalior 2023 to 2028. Web apps end to end and dev tools that check their own work. Open to a Summer 2027 SDE internship.">
 </picture>
 
-I'm in my fourth year of the Integrated B.Tech + M.Tech in Information Technology at ABV-IIITM Gwalior, graduating in 2028. Most of what I build starts as an annoyance in my own week: deadlines spread across mails, circulars and PDFs, a form asking a question I have already answered, a repo that looks fine until someone else opens it. Each project below takes one of those off my hands. Open source is where I learn what a change looks like when someone else has to review it.
+I'm in my fourth year of the Integrated B.Tech + M.Tech in Information Technology at ABV-IIITM Gwalior, graduating in 2028. Most of what I build starts as something annoying in my own week: deadlines spread across mails and PDFs, forms that ask a question I have already answered, a repo that looks fine until somebody else opens it. I like the version of a tool that can be checked, so most of mine keep the sentence or the test that justifies each answer.
 
-## Selected work
+<table>
+<tr>
+<td width="33%" valign="top">
+<a href="https://an-orchids-whisper.github.io/placement-pulse/"><img src="placement-pulse.png" alt="Placement Pulse: 220 active drives, filtered by batch, branch and CGPA"></a>
+<br><b><a href="https://an-orchids-whisper.github.io/placement-pulse/">Placement Pulse</a></b>
+<br><sub>Every placement drive on one board, matched against batch, branch and CGPA. Pulls from public job boards, drops what I am not eligible for, exports CSV and calendar.</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://an-orchids-whisper.github.io/deadline-radar/"><img src="deadline-radar.png" alt="Deadline Radar: deadlines grouped by when they are due, with the action for each"></a>
+<br><b><a href="https://an-orchids-whisper.github.io/deadline-radar/">Deadline Radar</a></b>
+<br><sub>Paste a mail or a circular and get one board of deadlines, each with the action and the sentence it came from. No model, so it works offline and a date can be traced back.</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://an-orchids-whisper.github.io/repo-audit/"><img src="repo-audit.png" alt="Repo Health Auditor: 89 out of 100, with the two findings it raised on my own repo"></a>
+<br><b><a href="https://an-orchids-whisper.github.io/repo-audit/">Repo Health Auditor</a></b>
+<br><sub>Paste a repository URL and get the report a reviewer would write in the first five minutes: tests, CI, committed secrets, README claims. I ran it on my own repo first and it found two things I had missed.</sub>
+</td>
+</tr>
+</table>
 
-| Project | What it does |
-| :-- | :-- |
-| **[Placement Pulse](https://placementpulse-placement-pulse.static.hf.space)**<br><sub>live</sub> | Every placement drive on one board, matched against batch, branch and CGPA, with filters, CSV and calendar export. |
-| **[Deadline Radar](https://github.com/An-Orchids-whisper/deadline-radar)**<br><sub>[live](https://placementpulse-deadline-radar.static.hf.space) · JavaScript</sub> | Turns a mail, circular or PDF into one board of deadlines, grouped by overdue, today and the next seven days, with `.ics` export. |
-| **[Answer Vault](https://github.com/An-Orchids-whisper/answer-vault)**<br><sub>[live](https://placementpulse-answer-vault.static.hf.space) · JavaScript</sub> | Finds the answer you already wrote when a form asks the same question again, with a match score. |
-| **[Repo Health Auditor](https://github.com/An-Orchids-whisper/repo-audit)**<br><sub>[live](https://placementpulse-repo-audit.static.hf.space) · JavaScript</sub> | Scores a public repo out of 100 and lists what a reviewer spots in the first five minutes: tests, CI, secrets, README claims. |
-| **[parseguard](https://github.com/An-Orchids-whisper/parseguard)**<br><sub>Python</sub> | Pulls holdings out of Indian financial-statement PDFs and flags the rows its own extraction cannot trust. |
-| **[Taaza](https://github.com/An-Orchids-whisper/taaza)**<br><sub>Python</sub> | A notice that knows when it is old: checks whether a circular is still in force. Built on AWS for Winter Hacks 2026. |
+Also running: **[Answer Vault](https://an-orchids-whisper.github.io/answer-vault/)** finds the answer you already wrote when a form asks the same question in different words, **[parseguard](https://github.com/An-Orchids-whisper/parseguard)** pulls holdings out of Indian financial-statement PDFs and flags the rows it cannot corroborate, and **[Taaza](https://github.com/An-Orchids-whisper/taaza)** works out whether a college circular is still valid and what replaced it.
 
-<sub>Earlier: **Raksha**, which reads a live call transcript and flags digital-arrest and OTP fraud; **Prep AI**, which runs mock interviews for a role. Neither is public yet.</sub>
+Newest: **[Repo Replay](https://github.com/An-Orchids-whisper/repo-replay)** draws a year of any public repository as one square per commit, coloured by who wrote it, and plays it back a week at a time.
 
-## Open source
+## In other people's code
 
-Ten merged pull requests upstream, and a few more in review.
+Fourteen pull requests merged upstream, eight open. This is where I learn what a change looks like when a stranger has to review it.
 
-- **Sugar Labs · [po-utils](https://github.com/sugarlabs/po-utils)** — four merged ([#15](https://github.com/sugarlabs/po-utils/pull/15), [#17](https://github.com/sugarlabs/po-utils/pull/17), [#18](https://github.com/sugarlabs/po-utils/pull/18), [#19](https://github.com/sugarlabs/po-utils/pull/19)) and two open, in translation tooling: quoted messages written twice, an escaped apostrophe leaking into the msgid, translations split over several lines dropped on refresh, and an INI export with no section for the English keys.
-- **Learning Equality · [ESP-Website](https://github.com/learning-unlimited/ESP-Website)** — six merged ([#5104](https://github.com/learning-unlimited/ESP-Website/pull/5104), [#5140](https://github.com/learning-unlimited/ESP-Website/pull/5140), [#5150](https://github.com/learning-unlimited/ESP-Website/pull/5150), [#5126](https://github.com/learning-unlimited/ESP-Website/pull/5126), [#5162](https://github.com/learning-unlimited/ESP-Website/pull/5162), [#5561](https://github.com/learning-unlimited/ESP-Website/pull/5561)) in a Django codebase: a wrong Content-Type on the autocomplete response, a fragile `co_varnames` check replaced with `getattr`, inline styles pulled out of the auth templates, and a bug where parallel lunches broke the schedule.
-- **FOSSology** — three fixes in review, in [fossology-python](https://github.com/fossology/fossology-python) ([#225](https://github.com/fossology/fossology-python/pull/225), [#226](https://github.com/fossology/fossology-python/pull/226)) and [Nirjas](https://github.com/fossology/Nirjas) ([#93](https://github.com/fossology/Nirjas/pull/93)): a clear message when an upload is missing, upload names matched instead of path suffixes, and a path that does not exist reported instead of an empty scan.
-- **AboutCode · [scancode-toolkit](https://github.com/aboutcode-org/scancode-toolkit)** — a packagedcode handler for Arch Linux `.SRCINFO` files, open as a draft ([#5730](https://github.com/aboutcode-org/scancode-toolkit/pull/5730)).
+**Sugar Labs · [po-utils](https://github.com/sugarlabs/po-utils)** — seven merged ([#15](https://github.com/sugarlabs/po-utils/pull/15), [#17](https://github.com/sugarlabs/po-utils/pull/17), [#18](https://github.com/sugarlabs/po-utils/pull/18), [#19](https://github.com/sugarlabs/po-utils/pull/19), [#24](https://github.com/sugarlabs/po-utils/pull/24), [#26](https://github.com/sugarlabs/po-utils/pull/26), [#28](https://github.com/sugarlabs/po-utils/pull/28)) in translation tooling. A refresh was dropping translations that were split over several lines, quoted messages were written twice, and an escaped apostrophe leaked into the msgid.
 
-## Stack
+**Learning Equality · [ESP-Website](https://github.com/learning-unlimited/ESP-Website)** — six merged ([#5104](https://github.com/learning-unlimited/ESP-Website/pull/5104), [#5126](https://github.com/learning-unlimited/ESP-Website/pull/5126), [#5140](https://github.com/learning-unlimited/ESP-Website/pull/5140), [#5150](https://github.com/learning-unlimited/ESP-Website/pull/5150), [#5162](https://github.com/learning-unlimited/ESP-Website/pull/5162), [#5561](https://github.com/learning-unlimited/ESP-Website/pull/5561)) in a Django codebase: a wrong `Content-Type` on the autocomplete response, a fragile `co_varnames` check replaced with `getattr`, inline styles pulled out of the auth templates, and a bug where parallel lunches broke the schedule.
 
-**Languages** Python · TypeScript · JavaScript · C++<br>
-**Web** React · Node.js · Flask · FastAPI<br>
-**Data** MongoDB · SQL
+**Jayant-Chaudhary · [hws_app](https://github.com/Jayant-Chaudhary/hws_app)** — one merged ([#1](https://github.com/Jayant-Chaudhary/hws_app/pull/1)): an NFC bag inventory toggle.
 
-## Elsewhere
+In review: two in [Music Blocks](https://github.com/sugarlabs/musicblocks/pulls?q=is%3Apr+author%3AAn-Orchids-whisper), two in ESP-Website, two in [fossology-python](https://github.com/fossology/fossology-python/pulls?q=is%3Apr+author%3AAn-Orchids-whisper), one in [Nirjas](https://github.com/fossology/Nirjas/pull/93), and a `.SRCINFO` packagedcode handler for [scancode-toolkit](https://github.com/aboutcode-org/scancode-toolkit/pull/5730).
 
-[Portfolio](https://an-orchids-whisper.github.io/) · [LinkedIn](https://www.linkedin.com/in/kartik-pal-iiitm/)
+## What I work in
+
+Python (Django, FastAPI, Flask) · TypeScript and JavaScript (React, Node) · MongoDB, SQL · C++
+
+## Reach me
+
+[kartikintern4@gmail.com](mailto:kartikintern4@gmail.com) · [LinkedIn](https://www.linkedin.com/in/kartik-pal-iiitm/) · [Portfolio](https://an-orchids-whisper.github.io/)

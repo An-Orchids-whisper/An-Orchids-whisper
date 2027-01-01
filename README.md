@@ -18,7 +18,7 @@ I'm in my fourth year of the Integrated B.Tech + M.Tech in Information Technolog
 <br><sub>Paste a mail or a circular and get one board of deadlines, each with the action and the sentence it came from. No model, so it works offline and a date can be traced back.</sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://an-orchids-whisper.github.io/repo-audit/"><img src="repo-audit.png" alt="Repo Health Auditor: 89 out of 100, with the two findings it raised on my own repo"></a>
+<a href="https://an-orchids-whisper.github.io/repo-audit/"><img src="repo-audit.png" alt="Repo Health Auditor: 97 out of 100, with the one finding it raised on my own repo"></a>
 <br><b><a href="https://an-orchids-whisper.github.io/repo-audit/">Repo Health Auditor</a></b>
 <br><sub>Paste a repository URL and get the report a reviewer would write in the first five minutes: tests, CI, committed secrets, README claims. I ran it on my own repo first and it found two things I had missed.</sub>
 </td>
